@@ -21,3 +21,10 @@ Open items to complete this repo. Tick the existing line when done.
 - [ ] 22.12. Read access for sessions and controllers through the MCP door (read right only; they never set seen marks)
 - [ ] 22.12. Later kinds extending `log-entry`: audit entry (vault keeps its own writer and rules), event entry
 - [ ] 22.12. Publish the cut in this repo with the first code
+- [ ] 22.12. MCP yes/no for the log uses the existing declaration (Audience / human_only per command + the human-only settings key `mcp-enabled`), never a second one; default NO; only `log.read-safe` names AI seat kinds, and only while `mcp-enabled` is on
+- [ ] 22.12. Sensitivity profiles (public, internal, personal, secret as data) beside the severity vocabulary; every text argument declares its sensitivity (replaces the plain personal mark); an entry takes the highest of its arguments
+- [ ] 22.12. Permit profile `log-view`: which sensitivity a role may see, one profile per role, selectable by the user; nothing chooses its own profile
+- [ ] 22.12. AI-safe view `log.read-safe`, redacted ONCE in the door: severity, module, time, text name; sensitive argument values become placeholders (name and type, never value-derived); real values never leave the door for this view
+- [ ] 22.12. Redacted export (workflow `log-export-safe`, human-started, header says profile and time) as the interim until the MCP bridge for module commands exists
+- [ ] 22.12. `no-ai` mark on an entry or a whole kind: absent from the AI-safe view and its export (only a count of hidden rows); an AI seat cannot switch it off
+- [ ] 22.12. Floor in code: the raw read is refused to every AI seat kind whatever the profile
