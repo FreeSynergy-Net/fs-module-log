@@ -32,4 +32,4 @@ Open items to complete this repo. Tick the existing line when done.
 - [ ] 22.12. `log.write` Audience excludes AI seat kinds for now; if AI writing is ever wanted the door stamps entries as AI-written
 - [ ] 22.12. `log-export-safe` and `log.read-safe` share ONE door function; the export names the permit profile, writes only where the person picks, and starts with a header (redacted for the profile, N entries hidden, delete after use)
 - [ ] 22.12. `mcp-enabled` for the log: only a person with the admin right may switch it (human-only key); an AI seat never can
-- [ ] 22.12. Align with the base kind Object `ai` level (no < view < allowed) once C1 lands it: `log.read-safe` is the `view` level
+- [ ] 22.12. Declare the base kind-level word `ai_access` (no | view | allowed, default no, narrowing along extends, AND with `mcp-enabled`; a card after object layer step 1): the log kind declares `view` for `log.read-safe`; sensitivity stays a field-level slot in the log
